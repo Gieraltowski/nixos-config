@@ -3,7 +3,7 @@
 {
   imports = [ ./hardware-configuration.nix ];
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [ "nix-command"];
 
   boot.extraModulePackages = with config.boot.kernelPackages; [];
 
@@ -219,6 +219,7 @@
     electrum
     fancontrol-gui
     steam
+    gimp
   ];
 
   system.stateVersion = "25.11";
